@@ -6,8 +6,8 @@ const SITE = {
   name: "KM Tech",
   tagline: "Engineering Tomorrow's Infrastructure",
   description: "We build scalable data platforms, cloud architectures, and analytics systems for businesses that run on insight.",
-  email: "your-real-email@example.com",
-  phone: "+91-XXXXXXXXXX",
+  email: "soumyaranjanmuduli198@gmail.com",
+  phone: "N/A",
   address: "Kalandi Muduli Tech, Kakatpur, Puri, Odisha, 752108",
   social: {
     linkedin: "#",
